@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "463810493338",
+    "project_id": "fitlife-495ae",
+    "storage_bucket": "fitlife-495ae.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:463810493338:android:e021d1cb566ab4c09fd823",
+        "android_client_info": {
+          "package_name": "com.example.test"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAbpCZqCsmBvpInSpMKZyVQtYUzqXF7uZs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:463810493338:android:1b4ae37a70f566bc9fd823",
+        "android_client_info": {
+          "package_name": "com.sambhav.fitlife"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAbpCZqCsmBvpInSpMKZyVQtYUzqXF7uZs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">test</string>
+    <string name="title_activity_main2">MainActivity2</string>
+    <string name="fit_life">Fit Life</string>
+    <string name="title_activity_login">LoginActivity</string>
+    <string name="title_activity_register">RegisterActivity</string>
+    <string name="title_activity_home_screen_activity.kt">HomeScreenActivity.kt</string>
+    <string name="title_activity_home_screen">HomeScreenActivity</string>
+    <string name="title_activity_navigation">NavigationActivity</string>
+    <string name="title_activity_my_application">MyApplication</string>
+</resources>

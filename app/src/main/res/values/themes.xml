@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.Test" parent="android:Theme.Material.Light.NoActionBar" />
+
+    <style name="Theme.test.Splash" parent="Theme.SplashScreen">
+        <!-- Background color -->
+        <item name="windowSplashScreenBackground">#FFFFFF</item>
+        <!-- Your app logo -->
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_launcher_foreground</item>
+        <!-- Animation duration -->
+        <item name="windowSplashScreenAnimationDuration">500</item>
+        <!-- Optional: remove status bar until transition -->
+        <item name="postSplashScreenTheme">@style/Theme.test.Splash</item>
+    </style>
+
+</resources>
